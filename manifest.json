@@ -1,0 +1,44 @@
+{
+  "name": "WealthPro VN — Quản Lý Tài Sản & Đầu Tư",
+  "short_name": "WealthPro VN",
+  "description": "Ứng dụng thống kê tài sản, quản lý danh mục đầu tư, bảng giá chứng khoán Việt Nam, tin tức vĩ mô và AI dự báo xu hướng tài chính.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0b1120",
+  "theme_color": "#0b1120",
+  "lang": "vi",
+  "categories": ["finance", "business", "productivity"],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Tổng quan tài sản",
+      "short_name": "Tổng quan",
+      "url": "./index.html#dashboard"
+    },
+    {
+      "name": "Bảng giá chứng khoán",
+      "short_name": "Bảng giá",
+      "url": "./index.html#stocks"
+    },
+    {
+      "name": "AI Dự báo xu hướng",
+      "short_name": "AI Dự báo",
+      "url": "./index.html#ai"
+    }
+  ]
+}
